@@ -19,7 +19,7 @@ Building things with Node.js, Spring Boot & occasionally breaking prod at 2am.
 <tr>
 <td width="60%">
 
-I'm a first-year CS student focused on backend development and FinTech. I like building systems that actually do something useful — REST APIs, finance trackers, football analytics, you name it. Currently exploring Node.js, deepening my Java/Spring Boot skills, and contributing to open source through **GirlScript Summer of Code 2026** (selected in Open Source + AI/Agents tracks).
+I'm a Pre Final-year CS student focused on backend development and FinTech. I like building systems that actually do something useful — REST APIs, finance trackers, football analytics, you name it. Currently exploring Node.js, deepening my Java/Spring Boot skills, and contributing to open source through **GirlScript Summer of Code 2026** (selected in Open Source + AI/Agents tracks).
 
 I write code that I'd be okay shipping, not just submitting.
 
